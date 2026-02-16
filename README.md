@@ -1,9 +1,9 @@
-# Live JS Evaluator ⚡
+# 📦 JavaScript Playground ⚡ Online JS Compiler
 
 **Write and run JavaScript code instantly — right from your Firefox toolbar.**  
 A sleek, dark‑themed JavaScript playground with live evaluation, persistent storage, and full console capture. Click the icon, write code, and see results in real time.
 
-[![Firefox Add‑on](https://img.shields.io/badge/Firefox-Add--on-FF7139?logo=firefoxbrowser)](https://addons.mozilla.org/en-GB/firefox/addon/live-js-evaluator/)  [![Version](https://img.shields.io/badge/version-1.0-blue)](https://github.com/onyxwizard/live-js-evaluator)  [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Firefox Add‑on](https://img.shields.io/badge/Firefox-Add--on-FF7139?logo=firefoxbrowser)](https://addons.mozilla.org/en-GB/firefox/addon/javascript-compiler/)  [![Version](https://img.shields.io/badge/version-1.0-blue)](https://github.com/onyxwizard/live-js-evaluator)  [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 ### Sample Output:
 <img width="1600" height="853" alt="0" src="https://github.com/user-attachments/assets/831a9391-2778-4b76-9fc0-0b7476a5c060" />
@@ -24,7 +24,7 @@ A sleek, dark‑themed JavaScript playground with live evaluation, persistent st
 ## 🚀 Installation
 
 ### ✅ From Firefox Add‑ons (Recommended)
-Once published, install directly from [addons.mozilla.org](https://addons.mozilla.org/en-GB/firefox/addon/live-js-evaluator/) with one click.
+Once published, install directly from [addons.mozilla.org](https://addons.mozilla.org/en-GB/firefox/addon/javascript-compiler/) with one click.
 
 ### 🛠️ From Source (Temporary Add‑on)
 1. Download or clone this repository:
